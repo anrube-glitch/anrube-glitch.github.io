@@ -15,7 +15,7 @@
 <meta property="og:description" content="Realismo black &amp; grey, retrato y mitología en Málaga. Piezas pensadas para toda la vida.">
 <meta property="og:url" content="https://anrube-glitch.github.io/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0a09'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23c9a46a'%3ERB%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230b0a09'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='30' text-anchor='middle' fill='%23cdbba0'%3ERB%3C/text%3E%3C/svg%3E">
 
 <script type="application/ld+json">
 {
@@ -54,7 +54,7 @@
 
 <style>
 :root{
-  --bg:#0b0a09; --bg2:#12100e; --ink:#e9e2d6; --muted:#9b9285; --gold:#c9a46a; --line:rgba(233,226,214,.13);
+  --bg:#0b0a09; --bg2:#12100e; --ink:#e9e2d6; --muted:#9b9285; --gold:#cdbba0; --line:rgba(233,226,214,.13);
   --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
   --ease:cubic-bezier(.2,.7,.2,1);
@@ -73,7 +73,7 @@ a{color:inherit;text-decoration:none}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 #glow{position:fixed;width:520px;height:520px;left:0;top:0;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:1;
-  background:radial-gradient(circle,rgba(201,164,106,.13),transparent 62%);transition:transform .25s var(--ease);will-change:transform}
+  background:radial-gradient(circle,rgba(205,187,160,.13),transparent 62%);transition:transform .25s var(--ease);will-change:transform}
 
 /* cabecera */
 header{position:fixed;inset:0 0 auto 0;z-index:40;transition:transform .5s var(--ease),background .4s,backdrop-filter .4s}
@@ -97,7 +97,7 @@ nav a:hover{color:var(--ink)} nav a:not(.btn):hover::after{width:100%}
 /* hero */
 .hero{min-height:100svh;display:flex;align-items:center;position:relative;padding:120px 0 90px;isolation:isolate}
 .hero::before{content:"";position:absolute;inset:0;z-index:-1;
-  background:radial-gradient(ellipse 70% 60% at 70% 35%,rgba(201,164,106,.12),transparent 65%),radial-gradient(ellipse 50% 50% at 15% 85%,rgba(120,90,55,.12),transparent 70%)}
+  background:radial-gradient(ellipse 70% 60% at 70% 35%,rgba(205,187,160,.12),transparent 65%),radial-gradient(ellipse 50% 50% at 15% 85%,rgba(130,112,90,.12),transparent 70%)}
 .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.9rem,8.4vw,7.6rem);line-height:1.04;letter-spacing:-.01em;margin:26px 0 30px;max-width:13ch}
 .hero h1 .l{display:block;overflow:hidden;padding:.14em .1em .2em 0;margin:-.14em 0 -.2em}
 .hero h1 .l>span{display:inline-block;transform:translateY(130%);animation:up 1.2s var(--ease) forwards}
@@ -108,12 +108,12 @@ nav a:hover{color:var(--ink)} nav a:not(.btn):hover::after{width:100%}
 .fade{opacity:0;animation:fadein 1.2s var(--ease) .55s forwards}
 @keyframes fadein{to{opacity:1}}
 .bust{position:absolute;right:1vw;top:50%;width:min(54vw,680px);aspect-ratio:1;transform:translateY(-50%);z-index:-1;will-change:transform;perspective:1100px;pointer-events:none}
-.bust .ring{position:absolute;inset:6%;border:1px solid rgba(201,164,106,.28);border-radius:50%;animation:spin 120s linear infinite}
-.bust .ring::before{content:"";position:absolute;inset:7%;border:1px dashed rgba(201,164,106,.22);border-radius:50%}
+.bust .ring{position:absolute;inset:6%;border:1px solid rgba(205,187,160,.28);border-radius:50%;animation:spin 120s linear infinite}
+.bust .ring::before{content:"";position:absolute;inset:7%;border:1px dashed rgba(205,187,160,.22);border-radius:50%}
 .bust .ring::after{content:"";position:absolute;left:50%;top:-4px;width:7px;height:7px;margin-left:-3px;background:var(--gold);border-radius:50%;box-shadow:0 0 14px var(--gold)}
 .bust .pose{position:absolute;inset:0;transform-style:preserve-3d;animation:sway 16s ease-in-out infinite,floaty 9s ease-in-out infinite}
 .bust img{width:100%;height:100%;object-fit:contain;mix-blend-mode:lighten;filter:grayscale(.25) contrast(1.05);-webkit-mask-image:radial-gradient(circle at 50% 46%,#000 52%,transparent 74%);mask-image:radial-gradient(circle at 50% 46%,#000 52%,transparent 74%)}
-.bust .sweep{position:absolute;inset:0;mix-blend-mode:overlay;background:linear-gradient(105deg,transparent 35%,rgba(255,226,170,.55) 50%,transparent 65%);background-size:260% 100%;animation:sweep 9s ease-in-out infinite;-webkit-mask-image:radial-gradient(circle at 50% 46%,#000 40%,transparent 66%);mask-image:radial-gradient(circle at 50% 46%,#000 40%,transparent 66%)}
+.bust .sweep{position:absolute;inset:0;mix-blend-mode:overlay;background:linear-gradient(105deg,transparent 35%,rgba(255,242,220,.55) 50%,transparent 65%);background-size:260% 100%;animation:sweep 9s ease-in-out infinite;-webkit-mask-image:radial-gradient(circle at 50% 46%,#000 40%,transparent 66%);mask-image:radial-gradient(circle at 50% 46%,#000 40%,transparent 66%)}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes sway{0%,100%{transform:rotateY(-17deg) rotateZ(-1deg)}50%{transform:rotateY(17deg) rotateZ(1deg)}}
 @keyframes floaty{0%,100%{translate:0 0}50%{translate:0 -14px}}
@@ -151,9 +151,9 @@ h2 em{color:var(--gold)}
 .tile:nth-child(4){grid-column:span 3}.tile:nth-child(5){grid-column:span 4;margin-top:-50px}.tile:nth-child(6){grid-column:span 5;aspect-ratio:4/5}
 .tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease),filter .6s;filter:saturate(.9)}
 .tile:hover img{transform:scale(1.06)}
-.tile:hover{border-color:rgba(201,164,106,.5)}
-.tile .ph{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-size:clamp(3rem,7vw,6rem);color:rgba(201,164,106,.16);font-style:italic}
-.tile.more{display:block}.tile.more .ph{color:rgba(201,164,106,.3);transition:color .5s,transform 1s var(--ease)}.tile.more:hover .ph{color:var(--gold);transform:scale(1.08)}
+.tile:hover{border-color:rgba(205,187,160,.5)}
+.tile .ph{position:absolute;inset:0;display:grid;place-items:center;font-family:var(--serif);font-size:clamp(3rem,7vw,6rem);color:rgba(205,187,160,.16);font-style:italic}
+.tile.more{display:block}.tile.more .ph{color:rgba(205,187,160,.3);transition:color .5s,transform 1s var(--ease)}.tile.more:hover .ph{color:var(--gold);transform:scale(1.08)}
 .tile figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 22px 20px;background:linear-gradient(transparent,rgba(0,0,0,.82));font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);transform:translateY(8px);opacity:.92;transition:.5s var(--ease)}
 .tile:hover figcaption{transform:none;opacity:1}
 .tile figcaption small{display:block;color:var(--muted);letter-spacing:.06em;text-transform:none;font-size:.85rem;margin-top:4px}
@@ -179,7 +179,7 @@ details p{padding:0 50px 28px 0;color:var(--muted);max-width:62ch}
 
 /* contacto */
 .contact{text-align:center;overflow:hidden;isolation:isolate}
-.contact::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 60% 55% at 50% 100%,rgba(201,164,106,.16),transparent 70%)}
+.contact::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 60% 55% at 50% 100%,rgba(205,187,160,.16),transparent 70%)}
 .contact h2{margin-inline:auto;max-width:16ch}
 .contact p.lead{max-width:48ch;margin:0 auto 40px;color:var(--muted)}
 .contact .cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
