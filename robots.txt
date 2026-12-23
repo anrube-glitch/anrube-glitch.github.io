@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://anrube-glitch.github.io/sitemap.xml
+Sitemap: https://ruiz-berrocal-tattoo.vercel.app/sitemap.xml
