@@ -103,8 +103,14 @@ nav a:hover{color:var(--ink)} nav a:not(.btn):hover::after{width:100%}
   background:radial-gradient(ellipse 70% 60% at 70% 35%,rgba(205,187,160,.12),transparent 65%),radial-gradient(ellipse 50% 50% at 15% 85%,rgba(130,112,90,.12),transparent 70%)}
 .hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.9rem,8.4vw,7.6rem);line-height:1.04;letter-spacing:-.01em;margin:26px 0 30px;max-width:13ch}
 .hero h1 .l{display:block;overflow:hidden;padding:.14em .1em .2em 0;margin:-.14em 0 -.2em}
-.hero h1 .l>span{display:inline-block;transform:translateY(130%);animation:up 1.2s var(--ease) forwards}
-.hero h1 .l:nth-child(2)>span{animation-delay:.14s;font-style:italic;color:var(--gold);padding-right:.08em}
+.hero h1{filter:drop-shadow(0 0 26px rgba(205,187,160,.16));animation:glow 6s ease-in-out 1.5s infinite}
+@keyframes glow{0%,12%,60%,100%{filter:drop-shadow(0 0 26px rgba(205,187,160,.14))}32%{filter:drop-shadow(0 0 34px rgba(255,236,200,.55))}}
+.hero h1 .l>span{--c:#d6cec0;display:inline-block;transform:translateY(130%);
+  background:linear-gradient(105deg,var(--c) 0%,var(--c) 42%,#fff 50%,var(--c) 58%,var(--c) 100%);background-size:300% 100%;background-position:0% 0;
+  -webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;
+  animation:up 1.2s var(--ease) forwards,shine 6s ease-in-out 1.5s infinite}
+.hero h1 .l:nth-child(2)>span{--c:#b8a78c;animation-delay:.14s,1.75s;font-style:italic;padding-right:.08em}
+@keyframes shine{0%,12%{background-position:0% 0}52%,100%{background-position:100% 0}}
 @keyframes up{to{transform:none}}
 .hero p.lead{max-width:46ch;color:var(--muted);font-size:1.12rem;margin-bottom:42px}
 .hero .cta{display:flex;gap:16px;flex-wrap:wrap}
