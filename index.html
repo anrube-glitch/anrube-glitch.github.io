@@ -120,8 +120,13 @@ nav a:hover{color:var(--ink)} nav a:not(.btn):hover::after{width:100%}
 .bust .ring{position:absolute;inset:6%;border:1px solid rgba(205,187,160,.28);border-radius:50%;animation:spin 120s linear infinite}
 .bust .ring::before{content:"";position:absolute;inset:7%;border:1px dashed rgba(205,187,160,.22);border-radius:50%}
 .bust .ring::after{content:"";position:absolute;left:50%;top:-4px;width:7px;height:7px;margin-left:-3px;background:var(--gold);border-radius:50%;box-shadow:0 0 14px var(--gold)}
-.bust .pose{position:absolute;inset:0;transform-style:preserve-3d;rotate:0 1 0 var(--gy,0deg);animation:sway 16s ease-in-out infinite,floaty 9s ease-in-out infinite}
-.bust img{width:100%;height:100%;object-fit:contain;mix-blend-mode:lighten;filter:grayscale(.25) contrast(1.05);-webkit-mask-image:radial-gradient(circle at 50% 46%,#000 52%,transparent 74%);mask-image:radial-gradient(circle at 50% 46%,#000 52%,transparent 74%)}
+.bust .pose{position:absolute;inset:0}
+.bust .fig{position:absolute;inset:0;mix-blend-mode:lighten;filter:grayscale(.25) contrast(1.05);-webkit-mask-image:radial-gradient(circle at 50% 46%,#000 52%,transparent 74%);mask-image:radial-gradient(circle at 50% 46%,#000 52%,transparent 74%)}
+.bust .fig img{display:block;width:100%;height:100%;object-fit:contain}
+/* solo se mueve la mano con la máquina: el cuerpo queda quieto */
+.bust .hand{position:absolute;inset:0;background:url(img/busto.jpg) 0 0/100% 100% no-repeat;transform-origin:34% 78%;-webkit-mask-image:radial-gradient(ellipse 14.5% 22% at 26% 61%,#000 66%,transparent 100%);mask-image:radial-gradient(ellipse 14.5% 22% at 26% 61%,#000 66%,transparent 100%);animation:trazo 5.5s ease-in-out infinite,temblor .16s linear infinite}
+@keyframes trazo{0%,100%{translate:0 0}22%{translate:-.45% .3%}48%{translate:.25% .55%}74%{translate:.5% -.1%}}
+@keyframes temblor{0%,100%{rotate:0deg}25%{rotate:.3deg}75%{rotate:-.3deg}}
 .bust .sweep{position:absolute;inset:0;mix-blend-mode:overlay;background:linear-gradient(105deg,transparent 35%,rgba(255,242,220,.55) 50%,transparent 65%);background-size:260% 100%;animation:sweep 9s ease-in-out infinite;-webkit-mask-image:radial-gradient(circle at 50% 46%,#000 40%,transparent 66%);mask-image:radial-gradient(circle at 50% 46%,#000 40%,transparent 66%)}
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes sway{0%,100%{transform:rotateY(-17deg) rotateZ(-1deg)}50%{transform:rotateY(17deg) rotateZ(1deg)}}
@@ -294,7 +299,7 @@ footer a:hover{color:var(--gold)}
 }
 @media (prefers-reduced-motion:reduce){
   /* se suaviza, pero no se quita: la web es muy visual */
-  .bust .pose{animation-duration:30s,16s}
+  .bust .hand{animation-duration:9s,.3s}
   .marquee div{animation-duration:80s}
   html{scroll-behavior:auto}
 }
@@ -324,7 +329,7 @@ footer a:hover{color:var(--gold)}
 <section class="hero">
   <div class="bust" aria-hidden="true" id="compass">
     <div class="ring"></div>
-    <div class="pose"><img src="img/busto.jpg" alt="Escultura de mármol de un tatuador trabajando" width="1200" height="1200" fetchpriority="high"><div class="sweep"></div></div>
+    <div class="pose"><div class="fig"><img src="img/busto.jpg" alt="Escultura de mármol de un tatuador trabajando" width="1200" height="1200" fetchpriority="high"><div class="hand"></div></div><div class="sweep"></div></div>
   </div>
   <div class="wrap">
     <p class="eyebrow fade">Tatuador en Málaga · Railway Studio</p>
