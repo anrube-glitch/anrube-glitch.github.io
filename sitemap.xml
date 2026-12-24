@@ -1,5 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ruiz-berrocal-tattoo.vercel.app/</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://ruiz-berrocal-tattoo.vercel.app/aviso-legal.html</loc><lastmod>2026-12-24</lastmod><changefreq>yearly</changefreq><priority>0.2</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://ruiz-berrocal-tattoo.vercel.app/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/portada.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/hades-tile.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/poseidon.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/caballo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/trabajo-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/trabajo-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/trabajo-4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/trabajo-5.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ruiz-berrocal-tattoo.vercel.app/tatuaje-black-and-grey-malaga.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/trabajo-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/poseidon.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/caballo.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/trabajo-5.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ruiz-berrocal-tattoo.vercel.app/tatuaje-mitologia-griega-malaga.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/hades-tile.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/poseidon.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/trabajo-1.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://ruiz-berrocal-tattoo.vercel.app/tatuajes-grandes-mangas-malaga.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/hades-tile.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/trabajo-5.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/trabajo-4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://ruiz-berrocal-tattoo.vercel.app/img/caballo.jpg</image:loc></image:image>
+  </url>
 </urlset>
